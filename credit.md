@@ -20,6 +20,8 @@
 # 7.Branch & main
 ![image](https://github.com/user-attachments/assets/95c6f1ad-eafd-4f7a-b2e9-dcf6039eb754)
 
-8.
+# 8.push up
+![image](https://github.com/user-attachments/assets/434c1362-c703-41ce-a0e8-9ad2bce75547)
+
 
 
