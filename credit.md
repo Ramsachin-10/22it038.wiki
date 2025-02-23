@@ -8,3 +8,5 @@
 # 3.create txt file
 [22it038.txt](https://github.com/user-attachments/files/18928763/22it038.txt)
 
+# 4.added txt file
+![image](https://github.com/user-attachments/assets/ab08c375-16e5-4fd5-8311-d0f63b6dd9e9)
