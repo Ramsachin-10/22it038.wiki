@@ -16,3 +16,8 @@
 
 # 6.git log
 ![image](https://github.com/user-attachments/assets/a01b8b55-1f10-448a-bde2-e0605a82060b)
+
+# 7.Branch & main
+![image](https://github.com/user-attachments/assets/95c6f1ad-eafd-4f7a-b2e9-dcf6039eb754)
+
+
