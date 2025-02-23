@@ -5,4 +5,6 @@
 # 2.docker installation
 ![image](https://github.com/user-attachments/assets/d2fbfb8a-24c3-4c5c-a87f-5597dbe801d3)
 
-3.
+# 3.create txt file
+[22it038.txt](https://github.com/user-attachments/files/18928763/22it038.txt)
+
