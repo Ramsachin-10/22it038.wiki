@@ -13,3 +13,6 @@
 
 # 5.user name & account
 ![image](https://github.com/user-attachments/assets/35dd7845-9401-40f9-ac68-c023712e3fd1)
+
+# 6.git log
+![image](https://github.com/user-attachments/assets/a01b8b55-1f10-448a-bde2-e0605a82060b)
