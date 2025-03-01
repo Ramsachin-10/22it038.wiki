@@ -43,6 +43,10 @@
 # 15.docker login
 ![image](https://github.com/user-attachments/assets/06e8788d-d701-4fa4-b78d-7ad01052a07a)
 
+# 16.docker logout
+![image](https://github.com/user-attachments/assets/4e4729a4-c9fb-4159-b13b-fec31afc7934)
+
+
 
 
 
