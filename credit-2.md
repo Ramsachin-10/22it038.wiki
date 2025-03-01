@@ -15,16 +15,8 @@
 
 # 6.docker run hello-world
 ![image](https://github.com/user-attachments/assets/f476c792-78e6-4614-ab38-c127c3be3736)
- 
+
 # 7.docker container view comment
 ![image](https://github.com/user-attachments/assets/b9b679bf-6b0e-4814-9445-f8d025ec54e5)
-
-# 8.docker container view
-![image](https://github.com/user-attachments/assets/c87931b5-703b-42d2-a900-5864e21d9328)
-
-# 9.docker container delete comment
-![image](https://github.com/user-attachments/assets/cede14d1-25b0-496b-96a2-0ad3b8378ce6)
-
-
 
 
