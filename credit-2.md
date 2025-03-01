@@ -31,6 +31,10 @@
 # 11.docker run the getting image
 ![image](https://github.com/user-attachments/assets/c67d3c51-be18-4225-9fd0-23741a61351d)
 
+# 12.docker view the contain (what we have done)
+![image](https://github.com/user-attachments/assets/c070a82e-0fcc-4d95-a73e-0074f1084afb)
+
+
 
 
 
