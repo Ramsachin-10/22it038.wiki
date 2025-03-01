@@ -9,3 +9,7 @@
  
 # 4.docker hello-world
 ![image](https://github.com/user-attachments/assets/60a7c6ed-0eb4-48ff-a338-f2aef3467942)
+
+# 5.docker rmi delete
+![image](https://github.com/user-attachments/assets/16796b60-3faf-4104-90a4-a928a94ea777)
+
