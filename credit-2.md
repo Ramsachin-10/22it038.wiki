@@ -3,3 +3,6 @@
 
 # 2.docker pull nginx
 ![image](https://github.com/user-attachments/assets/116f9c97-59e9-4d3c-86dc-782f24dc9523)
+ 
+# 3.docker images
+![image](https://github.com/user-attachments/assets/ad951df4-5c58-4d7f-8966-c4934589ca5b)
