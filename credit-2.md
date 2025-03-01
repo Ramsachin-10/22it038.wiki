@@ -19,4 +19,8 @@
 # 7.docker container view comment
 ![image](https://github.com/user-attachments/assets/b9b679bf-6b0e-4814-9445-f8d025ec54e5)
 
+# 8.docker container view
+![image](https://github.com/user-attachments/assets/07546eb2-3395-4ae8-a39c-0a1b7680ea4b)
+
+
 
