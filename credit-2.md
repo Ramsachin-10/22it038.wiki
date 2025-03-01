@@ -22,5 +22,9 @@
 # 8.docker container view
 ![image](https://github.com/user-attachments/assets/c87931b5-703b-42d2-a900-5864e21d9328)
 
+# 9.docker container delete comment
+![image](https://github.com/user-attachments/assets/cede14d1-25b0-496b-96a2-0ad3b8378ce6)
+
+
 
 
