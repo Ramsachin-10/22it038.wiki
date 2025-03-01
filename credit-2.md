@@ -25,6 +25,10 @@
 # 9.docker container delete comment
 ![image](https://github.com/user-attachments/assets/38f85990-c3a4-448e-a258-6ad7d1a344a3)
 
+# 10.docker getting image from another device
+![image](https://github.com/user-attachments/assets/3d65d7fb-16f1-430e-9e11-43011e6ea614)
+
+
 
 
 
