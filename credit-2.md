@@ -6,3 +6,6 @@
  
 # 3.docker images
 ![image](https://github.com/user-attachments/assets/ad951df4-5c58-4d7f-8966-c4934589ca5b)
+ 
+# 4.docker hello-world
+![image](https://github.com/user-attachments/assets/60a7c6ed-0eb4-48ff-a338-f2aef3467942)
