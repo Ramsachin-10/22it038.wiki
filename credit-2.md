@@ -28,6 +28,10 @@
 # 10.docker getting image from another device
 ![image](https://github.com/user-attachments/assets/3d65d7fb-16f1-430e-9e11-43011e6ea614)
 
+# 11.docker run the getting image
+![image](https://github.com/user-attachments/assets/c67d3c51-be18-4225-9fd0-23741a61351d)
+
+
 
 
 
