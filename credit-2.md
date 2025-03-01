@@ -13,3 +13,5 @@
 # 5.docker rmi delete
 ![image](https://github.com/user-attachments/assets/16796b60-3faf-4104-90a4-a928a94ea777)
 
+6.docker run hello-world
+![image](https://github.com/user-attachments/assets/f476c792-78e6-4614-ab38-c127c3be3736)
