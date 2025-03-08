@@ -13,3 +13,5 @@
 5.# docker-pipeline image code
 ![image](https://github.com/user-attachments/assets/2722aedc-cc66-474a-b565-b9f7c5e2d08a)
 
+6# docker pipeline image execute
+![image](https://github.com/user-attachments/assets/9126ed4a-2d79-447d-8382-65a606e71ca3)
