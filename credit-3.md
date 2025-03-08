@@ -10,4 +10,6 @@
 4.# hello-world execute
 ![image](https://github.com/user-attachments/assets/1f2c15cb-f525-4aba-9ca1-7be3375d2d57)
 
-5.# docker
+5.# docker-pipeline image code
+![image](https://github.com/user-attachments/assets/2722aedc-cc66-474a-b565-b9f7c5e2d08a)
+
