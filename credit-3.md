@@ -6,3 +6,6 @@
 
 3.# hello-world.plm code
 ![image](https://github.com/user-attachments/assets/2bc71bc2-fee4-44ae-92ea-03d8f9555f03)
+
+4.# hello-world execute
+![image](https://github.com/user-attachments/assets/1f2c15cb-f525-4aba-9ca1-7be3375d2d57)
